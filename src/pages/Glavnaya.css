@@ -1,0 +1,19 @@
+/* Glavnaya Page Styles */
+
+/* Grid pattern background */
+.glavnaya-grid {
+  background-image: 
+    linear-gradient(rgba(255, 255, 255, 0.012) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.012) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+/* Gradient text background */
+.gradient-text-bg {
+  background: linear-gradient(135deg, rgba(255,255,255,0.95) 0%, rgba(255,255,255,0.6) 100%);
+}
+
+/* Transform origin for animations */
+.transform-origin-center {
+  transform-origin: 0.5 0.5;
+}
